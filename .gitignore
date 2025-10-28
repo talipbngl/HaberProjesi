@@ -1,0 +1,15 @@
+# Sanal ortam klasörü
+venv/
+
+# Python cache dosyaları
+__pycache__/
+*.pyc
+
+# API Anahtarları ve Özel Bilgiler
+.env
+
+# Veritabanı dosyası
+*.db
+
+# Excel çıktıları
+*.xlsx
